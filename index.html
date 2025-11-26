@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Photography Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background-color: #222;
+      color: white;
+      padding: 20px 40px;
+      text-align: center;
+    }
+    h1 {
+      margin: 0;
+    }
+    nav {
+      margin: 20px 0;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #222;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #007BFF;
+    }
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px 0;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 15px;
+      margin-bottom: 40px;
+    }
+    .gallery-item {
+      background: white;
+      border-radius: 5px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .gallery-item img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    .gallery-item h3 {
+      margin: 10px 0;
+      padding: 0 10px;
+    }
+    form {
+      background: white;
+      padding: 20px;
+      border-radius: 6px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      max-width: 500px;
+      margin: auto;
+    }
+    form h2 {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+    }
+    input[type="text"], input[type="email"], select, textarea {
+      width: 100%;
+      padding: 8px;
+      box-sizing: border-box;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+    textarea {
+      resize: vertical;
+    }
+    button {
+      background-color: #007BFF;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      font-size: 16px;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-top: 15px;
+      width: 100%;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    footer {
+      text-align: center;
+      padding: 15px 0;
+      background: #222;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>John Doe Photography</h1>
+    <p>Capturing Your Moments Beautifully</p>
+  </header>
+
+  <nav>
+    <a href="#portraits">Portraits</a>
+    <a href="#landscape">Landscape</a>
+    <a href="#events">Events</a>
+    <a href="#booking">Book a Session</a>
+  </nav>
+
+  <div class="container">
+    <section id="portraits">
+      <h2>Portrait Photography</h2>
+      <div class="gallery">
+        <div class="gallery-item">
+          <img src="https://shotkit.com/wp-content/uploads/bb-plugin/cache/black-white-portrait-landscape-ade5826e329af05db2ec9fde4e5ade96-zybravgx2q47.jpg" alt="Portrait 1" />
+          <h3>Portrait 1</h3>
+        </div>
+        <div class="gallery-item">
+          <img src="https://furoore.com/wp-content/uploads/2025/07/golden-hour-outdoor-portrait.jpg" alt="Portrait 2" />
+          <h3>Portrait 2</h3>
+        </div>
+        <div class="gallery-item">
+          <img src="https://www.adorama.com/alc/wp-content/uploads/2023/04/nora-hutton-MtoEnbcQKKQ-unsplash.jpg" alt="Portrait 3" />
+          <h3>Portrait 3</h3>
+        </div>
+      </div>
+    </section>
+
+    <section id="landscape">
+      <h2>Landscape Photography</h2>
+      <div class="gallery">
+        <div class="gallery-item">
+          <img src="https://cdn.photoworkout.com/wp-content/uploads/2021/03/landscape-photography-settings-9-scaled.jpg?w=648&h=432" alt="Landscape 1" />
+          <h3>Landscape 1</h3>
+        </div>
+        <div class="gallery-item">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCyHmld6jc2AuOsSessT7pUhGKpvNzj4LopW9mNcW0-mO6utrXqGTlAVfRB7d75WMCan8&usqp=CAU" alt="Landscape 2" />
+          <h3>Landscape 2</h3>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.squarespace-cdn.com/content/v1/53fa4aaae4b009642c5e9bb0/1553443282791-TKTUDDULG633G8QR8B29/DSCF0376.jpg" alt="Landscape 3" />
+          <h3>Landscape 3</h3>
+        </div>
+      </div>
+    </section>
+
+    <section id="events">
+      <h2>Event Photography</h2>
+      <div class="gallery">
+        <div class="gallery-item">
+            <img src="https://images.pexels.com/photos/2608517/pexels-photo-2608517.jpeg" alt="events 1" />
+          <h3>events 1</h3>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.squarespace-cdn.com/content/v1/63dafc9edccdf60904af16f2/1719852752856-I3YIKGSSQAO6BV038V28/laser+dangers+for+cameras.jpeg" alt="events 2" />
+          <h3>events 2</h3>
+        </div>
+        <div class="gallery-item">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTakV1GX0XSqhOFgpmNL7eflKpP7SdBw8SLy7hElU9NRM4a1ITAJqzsGFPRSMXezjQ5vqA&usqp=CAU" alt="events 3" />
+          <h3>events 3</h3>
+        </div>
+      </div>
+    </section>
+
+        <section id="booking">
+      <h2>booking Photography</h2>
+      <div class="gallery">
+        <div class="gallery-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiAMP9wP7z57KFBiVYtsvNqBBJasJvruoJtkryMGgyzAS0i2aJNCcPlBcfiZD4Yzbb1DM&usqp=CAU" alt="booking 1" />
+          <h3>booking 1</h3>
+        </div>
+        <div class="gallery-item">
+          <img src="https://content.jdmagicbox.com/comp/kolkata/y5/033pxx33.xx33.211130102309.v5y5/catalogue/frame-your-moments-mukundapur-kolkata-photographers-0vuv0doni9.jpg" alt="booking 2" />
+          <h3>booking 2</h3>
+        </div>
+        <div class="gallery-item">
+          <img src="https://www.idontsaycheese.com/wp-content/uploads/2020/09/booking-clients-wedding-photography.jpg" alt="booking 3" />
+          <h3>booking 3</h3>
+        </div>
+      </div>
+    </section>
